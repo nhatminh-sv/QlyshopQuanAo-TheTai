@@ -1,0 +1,13 @@
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.exe.config
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.exe
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.pdb
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\bin\Debug\WindowsApp1.xml
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbprojResolveAssemblyReference.cache
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.FormLogin.resources
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.FormRegister.resources
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.MainForm.resources
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.Resources.resources
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.vbproj.GenerateResource.Cache
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.exe
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.xml
+C:\Users\admin-pc\Desktop\TAi\WindowsApp1\WindowsApp1\obj\Debug\WindowsApp1.pdb
